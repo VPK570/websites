@@ -1,0 +1,72 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-surface-tint: #765a00;
+  --color-on-primary: #ffffff;
+  --color-inverse-primary: #e8c265;
+  --color-inverse-on-surface: #f4f1e8;
+  --color-inverse-surface: #31312b;
+  --color-on-primary-container: #403000;
+  --color-on-primary-fixed: #251a00;
+  --color-surface: #fcf9f0;
+  --color-on-tertiary-container: #5b1f00;
+  --color-background: #fcf9f0;
+  --color-surface-variant: #e5e2da;
+  --color-on-secondary-fixed-variant: #474747;
+  --color-tertiary-fixed: #ffdbcd;
+  --color-on-tertiary: #ffffff;
+  --color-on-surface: #1c1c17;
+  --color-secondary-fixed: #e4e2e1;
+  --color-outline: #7f7665;
+  --color-on-surface-variant: #4d4637;
+  --color-on-tertiary-fixed: #360f00;
+  --color-primary-fixed-dim: #e8c265;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container: #f1eee5;
+  --color-surface-container-highest: #e5e2da;
+  --color-tertiary: #944925;
+  --color-on-secondary-container: #656464;
+  --color-surface-container-high: #ebe8df;
+  --color-on-error: #ffffff;
+  --color-tertiary-fixed-dim: #ffb596;
+  --color-on-tertiary-fixed-variant: #76320f;
+  --color-secondary: #5f5e5e;
+  --color-on-primary-fixed-variant: #594400;
+  --color-on-error-container: #93000a;
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+  --color-tertiary-container: #de835a;
+  --color-on-secondary-fixed: #1b1c1c;
+  --color-surface-bright: #fcf9f0;
+  --color-on-secondary: #ffffff;
+  --color-outline-variant: #d0c5b2;
+  --color-primary-container: #b8963e;
+  --color-secondary-container: #e4e2e1;
+  --color-primary: #765a00;
+  --color-surface-container-low: #f6f3ea;
+  --color-secondary-fixed-dim: #c8c6c5;
+  --color-on-background: #1c1c17;
+  --color-primary-fixed: #ffdf96;
+  --color-surface-dim: #dddad1;
+  --font-headline: "Noto Serif", serif;
+  --font-body: "Manrope", sans-serif;
+  --font-label: "Manrope", sans-serif;
+}
+
+body {
+  background: var(--color-surface);
+  color: var(--color-on-surface);
+  font-family: var(--font-body);
+}
+
+.gold-gradient {
+  background: linear-gradient(135deg, #765a00 0%, #b8963e 100%);
+}
+
+.hero-text-shadow {
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.15);
+}
+
+.material-symbols-outlined {
+  font-variation-settings: "FILL" 0, "wght" 300, "GRAD" 0, "opsz" 24;
+}
